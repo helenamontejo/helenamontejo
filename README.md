@@ -16,7 +16,7 @@ I am interested in data analysis, artificial intelligence and how to evaluate sy
 
 ## Open-source contribution
 
-Merged pull request in [Semantic Ethical Glass Box](https://github.com/gsi-upm/semantic_ethical_glass_box), a semantic logging tool for human-robot interaction:
+Merged pull request in [Semantic Ethical Glass Box](https://github.com/gsi-upm/semantic_ethical_glass_box), a tool that stores data as a graph and lets you query it:
 
 - [#62](https://github.com/gsi-upm/semantic_ethical_glass_box/pull/62): a worked example, with exercises and solutions, to learn the basics of the tool
 
