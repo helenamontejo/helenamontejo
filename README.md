@@ -9,6 +9,7 @@ I am interested in data analysis, artificial intelligence and how to evaluate sy
 | Project | Summary |
 |---|---|
 | [Clustering of retinal images](https://github.com/helenamontejo/retinal-image-clustering) | Grouping 5,600 retinal scans without labels: four families of clustering methods compared on embeddings from three neural networks |
+| [Image classification on CIFAR-10](https://github.com/helenamontejo/cifar10-vgg-classification) | VGG networks with and without residual connections, compared across three training set sizes |
 | [Movie reviews](https://github.com/helenamontejo/movie-reviews-flask) | Flask web application with MongoDB that completes each movie with Wikidata data, queried with SPARQL |
 | [Spain salary analysis](https://github.com/helenamontejo/spain-salary-analysis) | Seven editions of the Spanish wage survey (1995-2022) combined with population and education data |
 | [Term deposit prediction](https://github.com/helenamontejo/term-deposit-prediction) | Imbalanced classification with 11 % of positive cases, avoiding data leakage |
@@ -23,7 +24,7 @@ Merged pull request in [Semantic Ethical Glass Box](https://github.com/gsi-upm/s
 
 ## Tools in my public work
 
-Python · pandas · scikit-learn · Jupyter · Flask · SQLAlchemy · MySQL · MongoDB · C · FreeRTOS · RDF · SPARQL
+Python · pandas · scikit-learn · TensorFlow · Keras · Jupyter · Flask · SQLAlchemy · MySQL · MongoDB · C · FreeRTOS · RDF · SPARQL
 
 ## Contact
 
